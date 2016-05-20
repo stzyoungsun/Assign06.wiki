@@ -2,5 +2,16 @@
 * 작성중  
 
 ### Game (AniPangShootingWorld)
+* Scene
 
-## ㅇㄹㅇㄹ
+* Boss  
+
+*Enemy
+
+*Player
+
+* Item
+
+*리소스 로드
+
+
