@@ -4,8 +4,8 @@
 ### Game (AniPangShootingWorld)
 
 * Scene  
- [MenuView]  
- [SeletView]  
+   [MenuView]  
+   [SeletView]  
  [Round]  
 * Boss  
  [oneRoundBoss]  
