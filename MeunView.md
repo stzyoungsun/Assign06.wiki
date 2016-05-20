@@ -35,5 +35,26 @@ private function onProgress(progressCount : Number) : void
 3) 로그인
 
 ``` .actionscript
+public function statusHandle(event:StatusEvent):void
+{
+	if((event.level as String) == "INPUT_ID")
+	{
+		dispatchEvent(new StatusEvent("INPUT_ID", false, false, event.code, event.level));
+	}
+	else if((event.level as String) == "eventCode")
+	{
+		_drawSprite(event.level as String);
+	}
+}
 
+* Ane를 활용하여 로그인시 안드로이드 KeyBorad 이용
+
+* Ane를 통하여 ID를 입력 받고 입력 받은 값을 다시 air로 전송
+
+GameSetting.Class
+var path:File = File.applicationStorageDirectory.resolvePath( "data/" + _userName + "_Game.xml" );
+
+* 유저 ID를 이용하여 GameSetting의 xml를 생성
+
+* 생성된 xml를 이용하여 유저의 활동 내역 저장 후 같은 유저 로그인시 다시 그 xml로 로드 (자세한 내용 Setting 부분에서)
 ```
