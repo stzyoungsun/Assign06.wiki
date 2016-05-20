@@ -7,18 +7,18 @@
 
 * Boss  
 
-*Enemy  
+* Enemy  
 
-*Player  
+* Player  
 
 * Item  
 
-*리소스 로드  
+* 리소스 로드  
 
 * MessageBox  
 
 * Setting  
 
-*Utill  
+* Utill  
 
 
