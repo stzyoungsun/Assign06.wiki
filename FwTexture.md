@@ -66,3 +66,21 @@ public static function fromTexture(texture:FwTexture, region:Rectangle):FwTextur
 	-> region 범위의 크기에 맞춰진 텍스쳐를 반환한다
 }
 ```
+
+4) SubTexture 클래스 - flash.display3D.textures.Texture 객체와 해당 객체가 나타낼 UV 좌표 정보를 설정하는  클래스
+``` .actionscript
+public function SubTexture(baseTexture:Texture, parent:FwTexture, region:Rectangle, textureRegion:Rectangle)
+{
+	_baseTexture = baseTexture;
+	_parent = parent;
+	_region = region;
+			
+	_uvRegion = new Rectangle(
+		region.x / textureRegion.width,
+		region.y / textureRegion.height,
+		region.width / textureRegion.width,
+		region.height / textureRegion.height
+	);
+	-> UV 범위 설정
+}
+```
