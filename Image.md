@@ -1,7 +1,7 @@
 - 텍스쳐가 적용되어 화면에 출력되는 디스플레이 객체
 - Quad를 상속받고 있지만 구조상 Quad는 거의 사용되지 않고 있다. (Quad를 없애고 바로 DisplayObject를 상속받는 구조를 사용해야 했는데, 다른 작업이 바빠 그러지 못했습니다)
 
-(1) 렌더링
+1) 렌더링
 ``` .actionscript
 public override function render():void
 {
@@ -11,7 +11,7 @@ public override function render():void
 * Painter 객체의 batch를 호출해서 배칭하도록 한다.
 ```
 
-(2) 버퍼 데이터 생성
+2) 버퍼 데이터 생성
 ``` .actionscript
 	_vertexData = new <Number>
 	[
