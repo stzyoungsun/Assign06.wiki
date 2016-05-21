@@ -7,6 +7,8 @@
  * [QuadBatch]
  * [Image]
  * [ImageTextField]
+* animation
+ * [MovieClip]
 * rendering
  * [Painter]
 * event
