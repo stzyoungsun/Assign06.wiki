@@ -10,7 +10,7 @@ private function parseAtlasXml(atlasXml:XML):void
 {
 	for(var i:int = 0; i < atlasXml.child("SubTexture").length(); i++)
 	{
-			var name:String = atlasXml.child("SubTexture")[i].attribute("name");
+		var name:String = atlasXml.child("SubTexture")[i].attribute("name");
 		var x:Number = parseFloat(atlasXml.child("SubTexture")[i].attribute("x"));
 		var y:Number = parseFloat(atlasXml.child("SubTexture")[i].attribute("y"));
 		var width:Number = parseFloat(atlasXml.child("SubTexture")[i].attribute("width"));
