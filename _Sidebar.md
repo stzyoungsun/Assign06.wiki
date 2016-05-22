@@ -30,7 +30,7 @@
 ### Game (AniPangShootingWorld)
 
 * Scene  
- * [MenuView]  
+ * [MenuView] (https://github.com/stzyoungsun/Assign06/wiki/MeunView)
  * [SeletView]  
  * [Round] (https://github.com/stzyoungsun/Assign06/wiki/Round)  
 * Boss  
