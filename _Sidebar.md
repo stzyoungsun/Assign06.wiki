@@ -49,10 +49,9 @@
 * Player  
  * [Player]  (https://github.com/stzyoungsun/Assign06/wiki/Player)
 * Item  
- * [Item]  
+ * [Item]  (https://github.com/stzyoungsun/Assign06/wiki/Item)
 * Setting  
- * [GameSetting]  
- * [RoundSetting]  
+ * [Setting]  
 * UI  
  * [MessageBox]
 * Util  
