@@ -37,8 +37,10 @@
  * [BossObject] (https://github.com/stzyoungsun/Assign06/wiki/BossObject)
  * [OneRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/OneRoundBoss)
  * [TwoRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/TwoRoundBoss)
- * [ThreeRoundBoss]  
+ * [ThreeRoundBoss] (https://github.com/stzyoungsun/Assign06/wiki/ThreeRoundBoss)
 * Enemy  
+ * [EnemyLine]
+ * [EnemyOjbect]
  * [Rat]  
  * [Pig]  
  * [Monkey]  
@@ -48,17 +50,12 @@
  * [Player]  
 * Item  
  * [Item]  
-* ResourceLoader   
- * [ResourceLoader]  
-* UI  
- * [MessageBox]  
 * Setting  
  * [GameSetting]  
  * [RoundSetting]  
 * Util  
  * [UtilFunction]
  * [Traking]
- * [hpBar]  
  
 
 
