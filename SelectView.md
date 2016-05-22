@@ -11,6 +11,10 @@ _sceneSetting = GameSetting.instance.roundStateArray.Scene[viewNum];
 
 2) SelectVeiw 화면 안의 버튼
 
+![1] (http://i.imgur.com/63Vukih.jpg)
+
+* 저작권 sundaytoz
+
 * _decoClip : 화면을 단순히 꾸미기 위한 클립
 
 * _nextButton : 다음 View로 넘기기 위한 버튼
