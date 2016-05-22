@@ -34,7 +34,8 @@
  * [SeletView] (https://github.com/stzyoungsun/Assign06/wiki/SelectView)
  * [Round] (https://github.com/stzyoungsun/Assign06/wiki/Round)  
 * Boss  
- * [oneRoundBoss]  
+ * [BossObject]
+ * [OneRoundBoss]  
  * [TowRoundBoss]  
  * [ThreeRoundBoss]  
 * Enemy  
