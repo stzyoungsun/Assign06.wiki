@@ -32,7 +32,7 @@
 * Scene  
  * [MenuView]  
  * [SeletView]  
- * [Round]  
+ * [Round] (https://github.com/stzyoungsun/Assign06/wiki/Round)  
 * Boss  
  * [oneRoundBoss]  
  * [TowRoundBoss]  
