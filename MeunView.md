@@ -22,7 +22,8 @@ public class PrevLoadImage
 ```
 ![1] (https://raw.githubusercontent.com/stzyoungsun/Assign06/master/src/menuView.png)
 
-*애사심을 담아 애니팡2의 리소스를 슈팅월드로 변경
+* 저작권 SundayToz
+* 애사심을 담아 애니팡2의 리소스를 슈팅월드로 변경
 
 ***
 
