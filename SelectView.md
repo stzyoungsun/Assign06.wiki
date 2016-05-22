@@ -11,8 +11,6 @@ _sceneSetting = GameSetting.instance.roundStateArray.Scene[viewNum];
 
 2) SelectVeiw 화면 안의 버튼
 
-(이미지)
-
 * _decoClip : 화면을 단순히 꾸미기 위한 클립
 
 * _nextButton : 다음 View로 넘기기 위한 버튼
@@ -23,10 +21,14 @@ _sceneSetting = GameSetting.instance.roundStateArray.Scene[viewNum];
 
 * 각각의 Round 버튼 : 게임을 시작 하기 위한 버튼
 
+***
+
 3) RoundButton 
 
 * 각각의 버튼을 클리 시 상태에 맞는 메세지 박스 출력
 (이미지)
+
+***
 
 4) ItemWindow
 
@@ -54,6 +56,8 @@ private function drawtext(enumItem:Number):void
 * drawtext를 render에서 지속적으로 확인하여 게임내 재화 coin과 wing의 상태를 검사하여 itemwindow에 출력합니다.
 
 ```
+
+***
 
 5) Store
 
