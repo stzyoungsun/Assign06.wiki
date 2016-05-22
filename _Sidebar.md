@@ -47,7 +47,7 @@
  * [EnemyDog] (https://github.com/stzyoungsun/Assign06/wiki/EnemyDog)  
  * [EnemyChicken] (https://github.com/stzyoungsun/Assign06/wiki/EnemyChicken)  
 * Obstacle
- * [Meteo]
+ * [Meteo] (https://github.com/stzyoungsun/Assign06/wiki/Meteo)
 * Player  
  * [Player]  (https://github.com/stzyoungsun/Assign06/wiki/Player)
 * Item  
