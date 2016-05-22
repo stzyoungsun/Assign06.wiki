@@ -1,5 +1,5 @@
 1) 플레이어 모습  
-(이미지)
+![1] (http://i.imgur.com/lBAIHNI.gif)
 
 ***
 
