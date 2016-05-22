@@ -35,7 +35,7 @@
  * [Round] (https://github.com/stzyoungsun/Assign06/wiki/Round)  
 * Boss  
  * [BossObject] (https://github.com/stzyoungsun/Assign06/wiki/BossObject)
- * [OneRoundBoss]  
+ * [OneRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/OneRoundBoss)
  * [TowRoundBoss]  
  * [ThreeRoundBoss]  
 * Enemy  
