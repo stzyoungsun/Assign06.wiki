@@ -1,5 +1,7 @@
 1) EnemyLine 이란?  
-(이미지)
+![1] (http://i.imgur.com/jD0wtbC.gif)
+
+* 위의 gif 처럼 5명의 적이 동시에 등작하는 Line
 
 ***
 
