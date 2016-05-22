@@ -31,7 +31,7 @@
 
 * Scene  
  * [MenuView] (https://github.com/stzyoungsun/Assign06/wiki/MeunView)
- * [SeletView]  
+ * [SeletView] (https://github.com/stzyoungsun/Assign06/wiki/SelectView)
  * [Round] (https://github.com/stzyoungsun/Assign06/wiki/Round)  
 * Boss  
  * [oneRoundBoss]  
