@@ -40,12 +40,12 @@
  * [ThreeRoundBoss] (https://github.com/stzyoungsun/Assign06/wiki/ThreeRoundBoss)
 * Enemy  
  * [EnemyLine] (https://github.com/stzyoungsun/Assign06/wiki/EnemyLine)
- * [EnemyOjbect]
- * [Rat]  
- * [Pig]  
- * [Monkey]  
- * [Dog]  
- * [Chicken]  
+ * [EnemyOjbect] (https://github.com/stzyoungsun/Assign06/wiki/EnemyObject)
+ * [EnemyRat]  
+ * [EnemyPig]  
+ * [EnemyMonkey]  
+ * [EnemyDog]  
+ * [EnemyChicken]  
 * Player  
  * [Player]  
 * Item  
