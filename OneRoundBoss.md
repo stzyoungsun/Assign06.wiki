@@ -73,7 +73,7 @@ public override function dieBoss():void
 
 4)미사일의 발사
 
-``` .actionscipt
+``` .actionscript
 /**
 * 미사일을 발사 하는 함수 입니다. 미리 생성해 놓은 미사일을 선택하여 발사 합니다. 
 */		
