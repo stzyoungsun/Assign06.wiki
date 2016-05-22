@@ -1,5 +1,5 @@
 1) 적 병아리의 모습
-(이미지)
+![1] (http://i.imgur.com/0VRtrP2.png)
 
 ***
 
