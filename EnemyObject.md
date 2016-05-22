@@ -79,4 +79,4 @@ public override function render():void
 
 ***
 
-3) 모든 부분이 보스와 비슷 ([BossObject] ()참고)
+3) 모든 부분이 보스와 비슷 ([BossObject] (https://github.com/stzyoungsun/Assign06/wiki/BossObject) 참고)
