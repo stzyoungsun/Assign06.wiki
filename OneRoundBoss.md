@@ -68,3 +68,27 @@ public override function dieBoss():void
 * 보스가 체력이 0이 될 경우 3초 후에 사라지면서 아이템 재화를 뿌림
 * var item : ItemGroup = new ItemGroup(30,this.x, this.y,_stage) -> 30개의 아이템을 랜덤으로 뿌림
 ```
+
+***
+
+4)미사일의 발사
+
+``` .actionscipt
+/**
+* 미사일을 발사 하는 함수 입니다. 미리 생성해 놓은 미사일을 선택하여 발사 합니다. 
+*/		
+public function shooting(x:Number, y:Number, shotAngle:Number, shotSpeed:Number) : void
+{
+	//Note @유영선 발사 할 미사일 번호를 저장하는 변수
+	var bulletNum:Number = _bulletManager.bulletNumVector.pop();
+	//Note @유영선 선택 된 미사일을 ENEMY_BULLET_MOVING 상태로 설정
+	_bulletManager.bulletVector[bulletNum].objectType = ObjectType.ENEMY_BULLET_MOVING;
+	//Note @유영선 선택 된 미사일을 적들의 위치에 따라 재설정 그리고 크거 조절
+	_bulletManager.bulletVector[bulletNum].initBullet(x, y, Framework.viewport.width/30, Framework.viewport.width/30, shotAngle, shotSpeed);
+	//Note @유영선 round의 stage에 addChild
+	_stage.addChild(_bulletManager.bulletVector[bulletNum]);	
+	_bulletManager.bulletVector[bulletNum].visible = true;
+}
+
+* 미리 생성해 둔 _bulletManager의 bulletVector를 이용하여 한 번의 함수 호출에 한개의 미사일을 발사
+```
