@@ -1,4 +1,30 @@
 1) 배경 화면
+``` .actionscript
+public class PrevLoadImage
+	{
+		[Embed(source="../../menuView.png")]
+		public static const MENUVIEW:Class;
+		
+		[Embed(source="../../loading_gauge.png")]
+		public static const LOADING_GAUGE:Class;
+		
+		[Embed(source="../../panda.png")]
+		public static const ICON:Class;
+		
+		[Embed(source="../../loading_gauge.xml", mimeType="application/octet-stream")]
+		public static const LOADING_XML:Class;
+	
+		public function PrevLoadImage()	{ throw new Error("Abstract Class"); }
+	}
+
+* 로딩 전 리소스를 불러와서 메뉴에 이미지를 출력합니다.
+
+```
+![1] (https://raw.githubusercontent.com/stzyoungsun/Assign06/master/src/menuView.png)
+
+*애사심을 담아 애니팡2의 리소스를 슈팅월드로 변경
+
+***
 
 2) 로딩
 
