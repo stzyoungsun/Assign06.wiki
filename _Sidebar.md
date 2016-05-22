@@ -53,7 +53,7 @@
 * Setting  
  * [Setting] (https://github.com/stzyoungsun/Assign06/wiki/Setting)
 * UI  
- * [MessageBox]
+ * [MessageBox] (https://github.com/stzyoungsun/Assign06/wiki/MessageBox)
 * Util  
  * [UtilFunction]
  * [Traking]
