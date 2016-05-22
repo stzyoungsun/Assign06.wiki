@@ -1,5 +1,5 @@
-1) 적 개의 모습
-(이미지)
+1) 적 개의 모습  
+![1] (http://i.imgur.com/rsFlaNZ.png)
 
 ***
 
