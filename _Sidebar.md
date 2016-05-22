@@ -51,7 +51,7 @@
 * Item  
  * [Item]  (https://github.com/stzyoungsun/Assign06/wiki/Item)
 * Setting  
- * [Setting]  
+ * [Setting] (https://github.com/stzyoungsun/Assign06/wiki/Setting)
 * UI  
  * [MessageBox]
 * Util  
