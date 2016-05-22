@@ -1,31 +1,31 @@
 ### FrameWork
 * core
- * [Framework]
+ * [Framework](https://github.com/stzyoungsun/Assign06/wiki/Framework)
 * display
- * [DisplayObject]
- * [DisplayObjectContainer]
- * [QuadBatch]
- * [Image]
- * [ImageTextField]
+ * [DisplayObject](https://github.com/stzyoungsun/Assign06/wiki/DisplayObject)
+ * [DisplayObjectContainer](https://github.com/stzyoungsun/Assign06/wiki/DisplayObjectContainer)
+ * [QuadBatch](https://github.com/stzyoungsun/Assign06/wiki/QuadBatch)
+ * [Image](https://github.com/stzyoungsun/Assign06/wiki/Image)
+ * [ImageTextField](https://github.com/stzyoungsun/Assign06/wiki/ImageTextField)
 * animation
- * [MovieClip]
+ * [MovieClip](https://github.com/stzyoungsun/Assign06/wiki/MovieClip)
 * background
- * [BackGround]
+ * [BackGround](https://github.com/stzyoungsun/Assign06/wiki/BackGround)
 * rendering
- * [Painter]
+ * [Painter](https://github.com/stzyoungsun/Assign06/wiki/Painter)
 * event
- * [TouchEvent]
+ * [TouchEvent](https://github.com/stzyoungsun/Assign06/wiki/TouchEvent)
 * gameobject
- * [BulletManager]
- * [Collision]
+ * [BulletManager](https://github.com/stzyoungsun/Assign06/wiki/BulletManager)
+ * [Collision](https://github.com/stzyoungsun/Assign06/wiki/Collision)
 * scene
- * [SceneManager]
+ * [SceneManager](https://github.com/stzyoungsun/Assign06/wiki/SceneManager)
 * sound
- * [SoundManager]
+ * [SoundManager](https://github.com/stzyoungsun/Assign06/wiki/SoundManager)
 * texture
- * [TextureManager]
- * [FwTexture]
- * [AtlasTexture]
+ * [TextureManager](https://github.com/stzyoungsun/Assign06/wiki/TextureManager)
+ * [FwTexture](https://github.com/stzyoungsun/Assign06/wiki/FwTexture)
+ * [AtlasTexture](https://github.com/stzyoungsun/Assign06/wiki/AtlasTexture)
 
 ### Game (AniPangShootingWorld)
 
