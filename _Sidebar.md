@@ -40,7 +40,7 @@
  * [ThreeRoundBoss] (https://github.com/stzyoungsun/Assign06/wiki/ThreeRoundBoss)
 * Enemy  
  * [EnemyLine] (https://github.com/stzyoungsun/Assign06/wiki/EnemyLine)
- * [EnemyOjbect] (https://github.com/stzyoungsun/Assign06/wiki/EnemyObject)
+ * [EnemyObject] (https://github.com/stzyoungsun/Assign06/wiki/EnemyObject)
  * [EnemyRat] (https://github.com/stzyoungsun/Assign06/wiki/EnemyRat)
  * [EnemyPig] (https://github.com/stzyoungsun/Assign06/wiki/EnemyPig)
  * [EnemyMonkey] (https://github.com/stzyoungsun/Assign06/wiki/EnemyMonkey)  
