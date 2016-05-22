@@ -36,7 +36,7 @@
 * Boss  
  * [BossObject] (https://github.com/stzyoungsun/Assign06/wiki/BossObject)
  * [OneRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/OneRoundBoss)
- * [TowRoundBoss]  
+ * [TwoRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/TwoRoundBoss)
  * [ThreeRoundBoss]  
 * Enemy  
  * [Rat]  
