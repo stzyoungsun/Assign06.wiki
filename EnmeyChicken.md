@@ -12,7 +12,7 @@
 
 3) 사망시 랜덤위치로 분할 
 
-``` .actionscirpt
+``` .actionscript
 public function devide() : void
 {
 	var randomx : Number = 0;
