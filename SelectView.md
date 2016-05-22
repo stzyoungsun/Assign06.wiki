@@ -3,9 +3,9 @@
 ``` .actionScript
 _sceneSetting = GameSetting.instance.roundStateArray.Scene[viewNum];
 
-* GameSettiong에 저장 되어있는 View 정보를 로드
+* GameSettiong에 저장 되어있는 View 정보를 로드  
 
-* ViewNum : SelectView에서 한 화면의 단위 예(1~5 라운드는 OneVeiw)
+* ViewNum : SelectView에서 한 화면의 단위 예(1~5 라운드는 OneVeiw)  
 
 ```
 
@@ -30,8 +30,32 @@ _sceneSetting = GameSetting.instance.roundStateArray.Scene[viewNum];
 
 4) ItemWindow
 
-* Coin : 
+``` .actionscript
+private function drawtext(enumItem:Number):void
+{
+	switch(enumItem)
+	{
+		case ITEM_COIN:
+		{
+			itemTextField.text = String(SelectView.sgameTotalGold);
+			GameSetting.instance.roundStateArray.GameTotalGold = SelectView.sgameTotalGold; 
+			break;
+		}
+					
+		case ITEM_WING:
+		{
+			_itemTextField.text = String(SelectView.sgameWingCount);
+			GameSetting.instance.roundStateArray.GameWing = SelectView.sgameWingCount; 
+			break;
+		}
+	}
+}
+
+* drawtext를 render에서 지속적으로 확인하여 게임내 재화 coin과 wing의 상태를 검사하여 itemwindow에 출력합니다.
+
+```
 
 5) Store
 
 * Buy Wing : 게임을 할 수 있는 재화를 구매
+* Charge Free Coin : 게임내 재화들이 부족하여 게임을 진행 할 수 없을 경우를 대비해서 무료로 코인을 충전
