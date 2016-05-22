@@ -39,7 +39,7 @@
  * [TwoRoundBoss]  (https://github.com/stzyoungsun/Assign06/wiki/TwoRoundBoss)
  * [ThreeRoundBoss] (https://github.com/stzyoungsun/Assign06/wiki/ThreeRoundBoss)
 * Enemy  
- * [EnemyLine]
+ * [EnemyLine] (https://github.com/stzyoungsun/Assign06/wiki/EnemyLine)
  * [EnemyOjbect]
  * [Rat]  
  * [Pig]  
