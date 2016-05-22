@@ -41,11 +41,11 @@
 * Enemy  
  * [EnemyLine] (https://github.com/stzyoungsun/Assign06/wiki/EnemyLine)
  * [EnemyOjbect] (https://github.com/stzyoungsun/Assign06/wiki/EnemyObject)
- * [EnemyRat]  
- * [EnemyPig]  
- * [EnemyMonkey]  
- * [EnemyDog]  
- * [EnemyChicken]  
+ * [EnemyRat] (https://github.com/stzyoungsun/Assign06/wiki/EnemyRat)
+ * [EnemyPig] (https://github.com/stzyoungsun/Assign06/wiki/EnemyPig)
+ * [EnemyMonkey] (https://github.com/stzyoungsun/Assign06/wiki/EnemyMonkey)  
+ * [EnemyDog] (https://github.com/stzyoungsun/Assign06/wiki/EnemyDog)  
+ * [EnemyChicken] (https://github.com/stzyoungsun/Assign06/wiki/EnemyChicken)  
 * Player  
  * [Player]  
 * Item  
