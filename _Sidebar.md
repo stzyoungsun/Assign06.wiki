@@ -47,7 +47,7 @@
  * [EnemyDog] (https://github.com/stzyoungsun/Assign06/wiki/EnemyDog)  
  * [EnemyChicken] (https://github.com/stzyoungsun/Assign06/wiki/EnemyChicken)  
 * Player  
- * [Player]  
+ * [Player]  (https://github.com/stzyoungsun/Assign06/wiki/Player)
 * Item  
  * [Item]  
 * Setting  
